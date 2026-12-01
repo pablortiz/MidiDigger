@@ -12,7 +12,7 @@ playing, instrument by instrument, in 3D.
 **[▶ Install it free](https://github.com/pablortiz/MidiDigger/releases/latest)** · **[Get a licence](https://pablotab2.gumroad.com/l/gufosk?utm_source=readme&utm_medium=github&utm_content=top)** ·
 free to explore your library; the loop tools free for 7 days, then one payment.
 
-![Keys: your loop as a river over a piano keyboard, each instrument over the keys it takes, the program still moving behind it](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/gallery/g-keys-glass-loop-front.png)
+![Keys: your loop as a river over a piano keyboard, each instrument over the keys it takes, the program still moving behind it](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/17-scope-keys-glass.png)
 
 ## New in 1.2.6
 
@@ -32,7 +32,7 @@ free to explore your library; the loop tools free for 7 days, then one payment.
    with what is playing — same harmony, same groove — and puts the best one in. Not the one?
    **▶▶** plays the alternatives in time with your loop until one clicks.
 
-![Fill: the best fragments of your library for the bars you chose, each with its MIDI grid](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/program/p-loop-fill.png)
+![Fill: the best fragments of your library for the bars you chose, each with its MIDI grid](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/05-fill-results.png)
 
 ## Why it is different
 
@@ -49,7 +49,7 @@ free to explore your library; the loop tools free for 7 days, then one payment.
 - **Straight into your session.** Send the loop to LUNA as MIDI tracks or as rendered audio, at
   your session's tempo, or export a MIDI file for any DAW.
 
-![Parts: fragments of your library ranked by how well they fit what is playing](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/program/p-parts.png)
+![Parts: fragments of your library ranked by how well they fit what is playing](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/02-parts.png)
 
 ## ✦ See your music
 
@@ -58,11 +58,12 @@ in amber — moving with the sound:
 
 | 🎹 Keys | ▥ Bars | ≋ Waves |
 |---|---|---|
-| ![Keys](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/gallery/g-keys-night-song-front.png) | ![Bars](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/gallery/g-bars-synthwave-song-front.png) | ![Waves](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/gallery/g-waves-glass-song-front.png) |
+| ![Keys](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/16-scope-keys.png) | ![Bars](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/15-scope-bars.png) | ![Waves](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/14-scope-waves.png) |
 | A river over a piano keyboard: each instrument rises over the keys it takes, its notes and harmonics; the notes playing light their keys. | Each instrument's spectrum, low to high, like the classic OpenGL analyzers. | Each instrument's wave, its last waves trailing away behind it. |
 
-**[More pictures](https://github.com/pablortiz/MidiDigger/tree/main/docs/gallery)** — every view on
-every background, straight on and turned.
+Turn it all the way round, fill the whole window with it (✦ in the toolbar), and pick a background:
+Night, Black, Studio grey, Synthwave, Ocean, Ember, Forest — or **Glass**, as at the top of this page.
+**[All the pictures](https://github.com/pablortiz/MidiDigger/tree/main/docs/screens)**.
 
 ## ✎ Edit any pad
 
@@ -70,7 +71,7 @@ Double-click a pad for a small MIDI grid: move, stretch, copy, step input, the l
 drum lanes, velocity — and **Insert** a pattern as a new layer or as a groove over what is there.
 **▶ Only this** plays just that fragment, and every change is heard at once.
 
-![The pad editor: a fragment's notes, ready to edit](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/program/p-editor.png)
+![The pad editor: a fragment's notes, ready to edit](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/08-pad-editor.png)
 
 ## Made for
 
@@ -90,22 +91,20 @@ drum lanes, velocity — and **Insert** a pattern as a new layer or as a groove 
   bars that follow in that song; **Explore** opens its whole track under the loop.
 - **Copy between loops**, favourites in your own collections, and a piano to hear each sound.
 
-![Fill with nothing selected: the instruments that would fit the loop](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/program/p-instruments.png)
+![Fill with nothing selected: the instruments that would fit the loop](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/06-instruments.png)
 
 ## A tour of MIDI Digger
 
 | | |
 |---|---|
-| ![Files](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/program/p-files-song.png) | ![The loop playing](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/program/p-loop-playing.png) |
+| ![Files](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/01-files.png) | ![The loop playing](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/07-loop.png) |
 | **Files** — your library, a song open with every track, ready to hear or take bars from. | **The loop** — rows of pads from different songs, in one key and one tempo, the Scope under it. |
-| ![Summary](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/program/p-summary.png) | ![Explore](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/program/p-explore.png) |
+| ![Summary](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/04-summary.png) | ![Explore](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/09-explore.png) |
 | **Summary** — which instruments your library can add to this loop, and how many fragments fit. | **Explore** — a whole song under the loop: zoom, scroll, pick the bars you want. |
-| ![Choose row sound](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/program/p-sound.png) | ![LUNA Export](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/program/p-luna-export.png) |
+| ![Choose row sound](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/10-row-sound.png) | ![LUNA Export](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/11-luna-export.png) |
 | **Each row's sound** — the default, a SoundFont preset, or a LUNA instrument track. | **To LUNA** — new tracks with sound or MIDI, in one click. |
-| ![Favourites](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/program/p-favorites.png) | ![Data](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/program/p-data.png) |
+| ![Favourites](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/03-favorites.png) | ![Data](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/12-data.png) |
 | **Favourites** — your best finds, in collections of your own. | **Data** — everything it analysed, file by file and part by part. |
-| ![Backgrounds](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/shots/scope-backdrops.png) | ![Turned](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/shots/bars-turned.png) |
-| **Backgrounds** — Night, Black, Studio grey, Synthwave, Ocean, Ember, Forest, Glass. | **Turn it** — all the way round, from above, from below, closer. |
 
 ## Free and paid
 
