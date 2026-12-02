@@ -91,8 +91,6 @@ drum lanes, velocity — and **Insert** a pattern as a new layer or as a groove 
   bars that follow in that song; **Explore** opens its whole track under the loop.
 - **Copy between loops**, favourites in your own collections, and a piano to hear each sound.
 
-![Fill with nothing selected: the instruments that would fit the loop](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/06-instruments.png)
-
 ## A tour of MIDI Digger
 
 | | |
