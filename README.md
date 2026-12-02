@@ -9,8 +9,7 @@ bassline under your chords, the drums for your groove, the pad that sits on your
 and drops them into your loop, **in your key, in time, in one click**. Then it shows you your music
 playing, instrument by instrument, in 3D.
 
-**[▶ Install it free](https://github.com/pablortiz/MidiDigger/releases/latest)** · **[Get a licence](https://pablotab2.gumroad.com/l/gufosk?utm_source=readme&utm_medium=github&utm_content=top)** ·
-free to explore your library; the loop tools free for 7 days, then one payment.
+**[▶ Install it free](https://github.com/pablortiz/MidiDigger/releases/latest)** — no account, no card.
 
 ![Keys: your loop as a river over a piano keyboard, each instrument over the keys it takes, the program still moving behind it](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/17-scope-keys-glass.png)
 
