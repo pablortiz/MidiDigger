@@ -13,13 +13,16 @@ playing, instrument by instrument, in 3D.
 
 ![Keys: your loop as a river over a piano keyboard, each instrument over the keys it takes, the program still moving behind it](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/17-scope-keys-glass.png)
 
-## New in 1.2.6
+## New in 1.2.7
 
 - **✦ Scope** — your loop and your songs as 3D graphics drawn on your graphics card: **🎹 Keys**,
   **▥ Bars** and **≋ Waves**, one row per instrument. Fill the whole window with it, turn it all the
   way round, pick a background — even **Glass**, with your loop moving behind it.
 - **✎ Pad editor** — double-click any pad and edit its notes, heard as you edit.
 - **🔄 Rotate by phrases**, **⚖ Even velocities**, and a tidier loop toolbar.
+- **Clearer tools** — Rotate and Fill show what they build as tables in the log; song tracks show
+  each instrument's icon (click it to explore its sounds); **🕘 Heard songs** replays what you have
+  played; and the sound explorer was tidied up.
 
 ## From a folder of MIDI files to a loop in three steps
 
