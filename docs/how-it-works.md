@@ -29,26 +29,27 @@ files already analysed.
 
 ## 2. How a fragment is scored against the music
 
-Each candidate is compared with what is playing on 9 measures, each multiplied by its weight,
+Each candidate is compared with what is playing on 10 measures, each multiplied by its weight,
 plus a fixed value. The result goes through a logistic function: a 0 to 1 chance that the
 fragment was written for that music. Weights for bass, chords and melody; drums use rhythm only.
 
 | Measure | What it measures | Weight | Drums |
 |---|---|---:|---:|
-| clash | semitone clashes (up or down) when both sound | −3.52 | – |
-| chroma | same pitch classes, bar by bar | +4.52 | – |
-| harmonyCover | fragment notes on the context's notes | +0.15 | – |
-| hit | fragment hits landing with the context's (±1) | +0.08 | +0.72 |
-| cover | context hits the fragment also plays | +0.06 | +1.04 |
-| beat | same split of the beat (straight / swing / triplets) | +2.88 | +3.69 |
-| accent | same places of the bar struck | −1.09 | −1.79 |
-| bar | moving together, bar by bar | +2.45 | +1.82 |
-| density | how many more hits per bar (in octaves) | +0.23 | +0.14 |
-| fixed value | | −4.32 | −3.90 |
+| clash | semitone clashes (up or down) when both sound | −2.95 | – |
+| chroma | same pitch classes, bar by bar | +3.67 | – |
+| harmonyCover | fragment notes on the context's notes | −0.11 | – |
+| chordFit | fragment notes on the context's chord (its triad, bar by bar) | +2.08 | – |
+| hit | fragment hits landing with the context's (±1) | +0.20 | +0.70 |
+| cover | context hits the fragment also plays | +0.40 | +1.17 |
+| beat | same split of the beat (straight / swing / triplets) | +3.08 | +3.65 |
+| accent | same places of the bar struck | −1.24 | −1.59 |
+| bar | moving together, bar by bar | +2.00 | +2.22 |
+| density | how many more hits per bar (in octaves) | +0.22 | +0.15 |
+| fixed value | | −5.05 | −4.32 |
 
 The weights were learned by logistic regression from 3,000 songs: real combinations (parts
 that were written together) against random ones. On songs it had not seen, it tells them
-apart with an AUC of 0.86 for parts with notes and 0.73 for drums.
+apart with an AUC of 0.87 for parts with notes and 0.76 for drums.
 
 ## 3. How Fill chooses
 
@@ -58,7 +59,7 @@ Each candidate gets five sub-scores from 0 to 1, combined with fixed weights:
 
 | Part | Weight | What it measures |
 |---|---:|---|
-| Fit | 45 % | the 9 measures above: notes and rhythm against what the loop plays |
+| Fit | 45 % | the 10 measures above: notes and rhythm against what the loop plays |
 | Length | 25 % | how much of the target bars the fragment fills |
 | Dynamics | 15 % | how close its note velocities are to the loop's |
 | Activity | 5 % | how close its note density is to the loop's |
@@ -66,6 +67,14 @@ Each candidate gets five sub-scores from 0 to 1, combined with fixed weights:
 
 The best-scoring fragments of each instrument become its playlist (▶▶), so you can hear the
 alternatives in turn and keep the one you like.
+
+**Why Rotate varies.** The Fit score is deterministic: the same fragment over the same music
+always scores the same. The fragment that gets *placed*, though, is not always the single best
+one. Among the fragments that score within a few percent of the top, one is chosen at random,
+and fragments already used — or too similar to recent ones — are skipped. So pressing Rotate
+again brings a different, near-equally-fitting fragment instead of repeating the best: it
+explores the good alternatives rather than locking onto one. (With variety off, the
+best-scoring fragment is always taken.)
 
 ## 4. What Fill does to a fragment it puts in
 

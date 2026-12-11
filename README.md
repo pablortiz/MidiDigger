@@ -11,19 +11,24 @@ playing, instrument by instrument, in 3D.
 
 **[▶ Install it free](https://github.com/pablortiz/MidiDigger/releases/latest)**
 
-![Keys: your loop as a river over a piano keyboard, each instrument over the keys it takes, the program still moving behind it](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/17-scope-keys-glass.png)
+![Scope: your loop in 3D, each instrument in its own row, moving with the sound, over a Glass background with the program still playing behind it](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/video/scope.gif)
 
-## New in 1.2.8
+*Your loop, playing in 3D — one row per instrument. Drag to turn it, pick a background.*
 
-- **Big libraries** — point it at **tens or hundreds of thousands** of MIDI files: the names
-  **stream in** as it scans, a single huge folder opens, and **🔄 Rotate** stays smooth behind it.
-- **✦ Scope** — your loop and your songs as 3D graphics drawn on your graphics card: **🎹 Keys**,
-  **▥ Bars** and **≋ Waves**, one row per instrument. **Drag to turn it, wheel to zoom**, fill the
-  whole window, pick a background — even **Glass**, with your loop moving behind it.
-- **✎ Pad editor** — double-click any pad and edit its notes, heard as you edit.
-- **Richer sound, clearer tools** — a touch of reverb and chorus so the instruments sit together
-  (and no clipping, even on exports); click any instrument's **icon** (Parts, Summary, Fill results
-  or a loop's tracks) to open its **piano**; Rotate and Fill show what they build as tables in the log.
+**Watch it work:** [YouTube ▶](https://www.youtube.com/@MidiDigger) · [Instagram](https://www.instagram.com/mididigger/)
+
+## New in 1.2.9
+
+- **Jump to any bar, on the beat** — click the counter and the playhead (the **red line**) snaps
+  there in time, so you land exactly where the next part should come in.
+- **Copy and paste in the ✎ pad editor** — copy notes from one pad and paste them into another
+  (with proper keyboard focus), and the pad arrows now wrap around the kit.
+- **Lands the part more often** — refined the weights that score drums and a longer look at how
+  the chords resolve, so **✨ Fill** and **🔄 Rotate** pick a fragment that fits even better.
+
+Recent versions also brought **big libraries** (tens or hundreds of thousands of MIDI files, names
+streaming in as it scans), the **✦ Scope** 3D view above, the **✎ pad editor**, and richer sound
+with a touch of reverb and chorus — all below.
 
 ## From a folder of MIDI files to a loop in three steps
 
@@ -52,6 +57,10 @@ playing, instrument by instrument, in 3D.
 - **Straight into your session.** Send the loop to LUNA as MIDI tracks or as rendered audio, at
   your session's tempo, or export a MIDI file for any DAW.
 
+![Rotate: while the loop plays, one instrument at a time gets a new part that fits the others, phrase by phrase](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/video/rotate.gif)
+
+*🔄 Rotate at work: the loop keeps rewriting itself, one instrument at a time, while it plays.*
+
 ![Parts: fragments of your library ranked by how well they fit what is playing](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/02-parts.png)
 
 ## ✦ See your music
@@ -65,7 +74,11 @@ in amber — moving with the sound:
 | A river over a piano keyboard: each instrument rises over the keys it takes, its notes and harmonics; the notes playing light their keys. | Each instrument's spectrum, low to high, like the classic OpenGL analyzers. | Each instrument's wave, its last waves trailing away behind it. |
 
 Turn it all the way round, fill the whole window with it (✦ in the toolbar), and pick a background:
-Night, Black, Studio grey, Synthwave, Ocean, Ember, Forest — or **Glass**, as at the top of this page.
+Night, Black, Studio grey, Synthwave, Ocean, Ember, Forest — or **Glass**, as in the moving view at
+the top of this page.
+
+![Keys on Glass: your loop as a river over a piano keyboard, each instrument over the keys it takes, the program still moving behind it](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/17-scope-keys-glass.png)
+
 **[All the pictures](https://github.com/pablortiz/MidiDigger/tree/main/docs/screens)**.
 
 ## ✎ Edit any pad
@@ -74,7 +87,9 @@ Double-click a pad for a small MIDI grid: move, stretch, copy, step input, the l
 drum lanes, velocity — and **Insert** a pattern as a new layer or as a groove over what is there.
 **▶ Only this** plays just that fragment, and every change is heard at once.
 
-![The pad editor: a fragment's notes, ready to edit](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/screens/08-pad-editor.png)
+![The pad editor: a fragment's notes, moving, copied and edited, heard as it changes](https://raw.githubusercontent.com/pablortiz/MidiDigger/main/docs/video/pad-editor.gif)
+
+*Double-click a pad, edit its notes, hear every change at once.*
 
 ## Made for
 
@@ -146,6 +161,9 @@ Something not working, a problem with your licence key, or a question? Write to
 **[pot@elper.es](mailto:pot@elper.es?subject=MIDI%20Digger)**. Say which version you have (it is in
 the title bar of MIDI Digger's window) and what you were doing. MIDI Digger is made by one
 independent developer: every message is read.
+
+**Follow along:** demos and new parts on [YouTube](https://www.youtube.com/@MidiDigger) and
+[Instagram](https://www.instagram.com/mididigger/).
 
 ## Licence
 
