@@ -23,7 +23,7 @@ tempo, key, and the note and hit summaries the fit measures are worked out from.
 *Include MIDI events* also stores each fragment's notes, volume, pan, sustain, pitch bend and
 tempo. *Restore* brings a saved analysis back without analysing again, adding its files to
 those already analysed. *Clear analysis* forgets it all (the list of files, favourites and
-loops stay), so a library can be kept as several saved analyses, one per range of folders, and
+loops stay), so a library can be kept as several saved analyses, one per set of folders, and
 switched between with *Clear analysis* and *Restore*. In *Files*, **Analysed** shows only the
 files already analysed.
 

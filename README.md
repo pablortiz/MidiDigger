@@ -17,18 +17,17 @@ playing, instrument by instrument, in 3D.
 
 **Watch it work:** [YouTube ▶](https://www.youtube.com/@MidiDigger) · [Instagram](https://www.instagram.com/mididigger/)
 
-## New in 1.2.9
+## New in 1.2.10
 
-- **Jump to any bar, on the beat** — click the counter and the playhead (the **red line**) snaps
-  there in time, so you land exactly where the next part should come in.
-- **Copy and paste in the ✎ pad editor** — copy notes from one pad and paste them into another
-  (with proper keyboard focus), and the pad arrows now wrap around the kit.
-- **Lands the part more often** — refined the weights that score drums and a longer look at how
-  the chords resolve, so **✨ Fill** and **🔄 Rotate** pick a fragment that fits even better.
+- **Analyse just the folders you want** — the Analyse window lists every folder of your library
+  with a tick box, how many files it has and how many are still to go (✓ when done). Tick any
+  folders, next to each other or not, filter the list as you type, and it opens at once even on
+  huge libraries.
 
-Recent versions also brought **big libraries** (tens or hundreds of thousands of MIDI files, names
-streaming in as it scans), the **✦ Scope** 3D view above, the **✎ pad editor**, and richer sound
-with a touch of reverb and chorus — all below.
+Recent versions also brought **jump to any bar on the beat** (the red line), **copy and paste**
+in the ✎ pad editor, sharper scoring for **✨ Fill** and **🔄 Rotate**, **big libraries** (tens or
+hundreds of thousands of MIDI files, names streaming in as it scans), the **✦ Scope** 3D view
+above, and richer sound with a touch of reverb and chorus — all below.
 
 ## From a folder of MIDI files to a loop in three steps
 
@@ -140,7 +139,7 @@ brings your own library to life.
 1. Install it from LUNA's **Discover**, or download `MIDI-Digger.lunaaddon` from the
    [latest release](https://github.com/pablortiz/MidiDigger/releases/latest) and double-click it.
 2. Open LUNA → **Add Ons → MIDI Digger**.
-3. Choose your MIDI folder and press **Analyse** (all of it, or a range of its folders).
+3. Choose your MIDI folder and press **Analyse** (all of it, or just the folders you tick).
 
 Requires LUNA 3.1.1 or later (tested on Windows). The Scope uses WebGL 2, which any recent
 graphics card has.
