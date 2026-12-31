@@ -22,10 +22,11 @@ library, how it scores a fragment against the music, and how Fill chooses.
 tempo, key, and the note and hit summaries the fit measures are worked out from. Ticking
 *Include MIDI events* also stores each fragment's notes, volume, pan, sustain, pitch bend and
 tempo. *Restore* brings a saved analysis back without analysing again, adding its files to
-those already analysed. *Clear analysis* forgets it all (the list of files, favourites and
-loops stay), so a library can be kept as several saved analyses, one per set of folders, and
-switched between with *Clear analysis* and *Restore*. In *Files*, **Analysed** shows only the
-files already analysed.
+those already analysed; one of a folder that is not in the library offers to add that folder
+to it (or make it the library) first. *Clear analysis* forgets it all (the list of files,
+favourites and loops stay), so a library can be kept as several saved analyses, one per set of
+folders, and switched between with *Clear analysis* and *Restore*. In *Files*, **Analysed**
+shows only the files already analysed.
 
 ## 2. How a fragment is scored against the music
 

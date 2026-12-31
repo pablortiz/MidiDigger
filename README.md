@@ -17,14 +17,17 @@ playing, instrument by instrument, in 3D.
 
 **Watch it work:** [YouTube ▶](https://www.youtube.com/@MidiDigger) · [Instagram](https://www.instagram.com/mididigger/)
 
-## New in 1.2.10
+## New in 1.2.11
 
-- **Analyse just the folders you want** — the Analyse window lists every folder of your library
-  with a tick box, how many files it has and how many are still to go (✓ when done). Tick any
-  folders, next to each other or not, filter the list as you type, and it opens at once even on
-  huge libraries.
+- **Loops take long fragments whole** — drop 32 bars on a new 16-bar loop and the loop grows to
+  fit them (up to 32 bars), instead of cutting everything after bar 16.
+- **Restore an analysis from another folder** — Data → Restore… offers to add that folder to your
+  library (or make it your library), then restores its analysis.
+- **Clearer messages** — if MIDI Digger can't read your MIDI files, it tells you what to do:
+  press **Allow MIDI access** and choose your library's folder.
 
-Recent versions also brought **jump to any bar on the beat** (the red line), **copy and paste**
+Recent versions also brought **Analyse just the folders you tick**, **jump to any bar on the
+beat** (the red line), **copy and paste**
 in the ✎ pad editor, sharper scoring for **✨ Fill** and **🔄 Rotate**, **big libraries** (tens or
 hundreds of thousands of MIDI files, names streaming in as it scans), the **✦ Scope** 3D view
 above, and richer sound with a touch of reverb and chorus — all below.
